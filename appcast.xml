@@ -4,10 +4,10 @@
     <title>Ratel</title>
     <link>https://github.com/benjaminb10/ratel-versions</link>
     <item>
-      <title>Ratel 0.6.2</title>
-      <pubDate>Thu, 03 Dec 2026 02:11:14 +0000</pubDate>
-      <sparkle:version>48</sparkle:version>
-      <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+      <title>Ratel 0.6.3</title>
+      <pubDate>Thu, 03 Dec 2026 02:25:01 +0000</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <style>
@@ -15,9 +15,9 @@
   body { font: 13px -apple-system, sans-serif; line-height: 1.45; margin: 14px 16px; }
   ul { padding-left: 18px; margin: 6px 0; } li { margin: 4px 0; }
 </style>
-<p>Correctifs : résumé du matin des mails sur WhatsApp, WhatsApp intégré plus solide, fenêtre de mise à jour en français.</p>
+<p>La mise à jour s'installe même si une fenêtre de Ratel est restée ouverte.</p>
       ]]></description>
-      <enclosure url="https://github.com/benjaminb10/ratel-versions/releases/download/v0.6.2/Ratel-0.6.2.dmg" type="application/octet-stream" sparkle:edSignature="itCQylyem2lpgEdNaubk0+2bLjjf9xJRsLXMCe28Dx+dmMAujL3QVEFxHuKEpJzOhXNQJ4UEzwRlzTjbAmpOAA==" length="11863902" />
+      <enclosure url="https://github.com/benjaminb10/ratel-versions/releases/download/v0.6.3/Ratel-0.6.3.dmg" type="application/octet-stream" sparkle:edSignature="MQ7Oc/UG3YzhjqBvjVW/x1xrpDDGlCMKnL39u3uegAVW+BkLsM03b3S2vUICfQb3vrhGjhaz1XeXruIE2JsxCA==" length="11864478" />
     </item>
   </channel>
 </rss>
