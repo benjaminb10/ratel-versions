@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Ratel</title>
+    <link>https://github.com/benjaminb10/ratel-versions</link>
+    <item>
+      <title>Ratel 0.6.0</title>
+      <pubDate>Thu, 03 Dec 2026 01:38:38 +0000</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 13px -apple-system, sans-serif; line-height: 1.45; margin: 14px 16px; }
+  ul { padding-left: 18px; margin: 6px 0; } li { margin: 4px 0; }
+</style>
+<p>Première version publiée : Ratel se met à jour tout seul, une fois par jour.</p>
+      ]]></description>
+      <enclosure url="https://github.com/benjaminb10/ratel-versions/releases/download/v0.6.0/Ratel-0.6.0.dmg" type="application/octet-stream" sparkle:edSignature="F8EAp+5lZUpg183E2N8sE9VGoGgMAtGqvFntU/P1C3XOwelrntRdguWDJxkjw0iK3LAZcyn22afbJtXnGoG+Cw==" length="7614930" />
+    </item>
+  </channel>
+</rss>
