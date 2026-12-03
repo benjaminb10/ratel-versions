@@ -4,10 +4,10 @@
     <title>Ratel</title>
     <link>https://github.com/benjaminb10/ratel-versions</link>
     <item>
-      <title>Ratel 0.6.3</title>
-      <pubDate>Thu, 03 Dec 2026 02:25:01 +0000</pubDate>
-      <sparkle:version>51</sparkle:version>
-      <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
+      <title>Ratel 0.6.4</title>
+      <pubDate>Thu, 03 Dec 2026 02:29:28 +0000</pubDate>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>0.6.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <style>
@@ -15,9 +15,9 @@
   body { font: 13px -apple-system, sans-serif; line-height: 1.45; margin: 14px 16px; }
   ul { padding-left: 18px; margin: 6px 0; } li { margin: 4px 0; }
 </style>
-<p>La mise à jour s'installe même si une fenêtre de Ratel est restée ouverte.</p>
+<p>Petits correctifs.</p>
       ]]></description>
-      <enclosure url="https://github.com/benjaminb10/ratel-versions/releases/download/v0.6.3/Ratel-0.6.3.dmg" type="application/octet-stream" sparkle:edSignature="MQ7Oc/UG3YzhjqBvjVW/x1xrpDDGlCMKnL39u3uegAVW+BkLsM03b3S2vUICfQb3vrhGjhaz1XeXruIE2JsxCA==" length="11864478" />
+      <enclosure url="https://github.com/benjaminb10/ratel-versions/releases/download/v0.6.4/Ratel-0.6.4.dmg" type="application/octet-stream" sparkle:edSignature="TNkAyqK2MklONxnbiFKS5l5JYkLyUoiUS/PZkbrj7TA3ulSWxpVuxud1aBHpKBqfYA46NhSoGtJNVhMYknMrAg==" length="11864473" />
     </item>
   </channel>
 </rss>
