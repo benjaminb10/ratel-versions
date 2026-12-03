@@ -4,10 +4,10 @@
     <title>Ratel</title>
     <link>https://github.com/benjaminb10/ratel-versions</link>
     <item>
-      <title>Ratel 0.6.1</title>
-      <pubDate>Thu, 03 Dec 2026 01:40:05 +0000</pubDate>
-      <sparkle:version>43</sparkle:version>
-      <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+      <title>Ratel 0.6.2</title>
+      <pubDate>Thu, 03 Dec 2026 02:11:14 +0000</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <style>
@@ -15,9 +15,9 @@
   body { font: 13px -apple-system, sans-serif; line-height: 1.45; margin: 14px 16px; }
   ul { padding-left: 18px; margin: 6px 0; } li { margin: 4px 0; }
 </style>
-<p>Assistant de la boîte mail : alertes des mails importants sur WhatsApp, résumé du matin, relances et brouillons de réponse.</p>
+<p>Correctifs : résumé du matin des mails sur WhatsApp, WhatsApp intégré plus solide, fenêtre de mise à jour en français.</p>
       ]]></description>
-      <enclosure url="https://github.com/benjaminb10/ratel-versions/releases/download/v0.6.1/Ratel-0.6.1.dmg" type="application/octet-stream" sparkle:edSignature="LubUz9Huu4SgImeNfwLChqZQ4npZyNeu4JJGYIIiK/F8pbd//GoD42WE4noM4txE1ztptee3gp/WNOrrEOyUBg==" length="7673250" />
+      <enclosure url="https://github.com/benjaminb10/ratel-versions/releases/download/v0.6.2/Ratel-0.6.2.dmg" type="application/octet-stream" sparkle:edSignature="itCQylyem2lpgEdNaubk0+2bLjjf9xJRsLXMCe28Dx+dmMAujL3QVEFxHuKEpJzOhXNQJ4UEzwRlzTjbAmpOAA==" length="11863902" />
     </item>
   </channel>
 </rss>
