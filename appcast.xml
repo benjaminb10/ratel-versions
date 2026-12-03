@@ -4,10 +4,10 @@
     <title>Ratel</title>
     <link>https://github.com/benjaminb10/ratel-versions</link>
     <item>
-      <title>Ratel 0.6.5</title>
-      <pubDate>Thu, 03 Dec 2026 02:38:23 +0000</pubDate>
-      <sparkle:version>54</sparkle:version>
-      <sparkle:shortVersionString>0.6.5</sparkle:shortVersionString>
+      <title>Ratel 0.6.6</title>
+      <pubDate>Thu, 03 Dec 2026 02:42:10 +0000</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>0.6.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <style>
@@ -15,9 +15,9 @@
   body { font: 13px -apple-system, sans-serif; line-height: 1.45; margin: 14px 16px; }
   ul { padding-left: 18px; margin: 6px 0; } li { margin: 4px 0; }
 </style>
-<p>La mise à jour s'installe même si une fenêtre de Ratel est ouverte.</p>
+<p>Relier WhatsApp et Planifié s'ouvrent dans leur propre fenêtre.</p>
       ]]></description>
-      <enclosure url="https://github.com/benjaminb10/ratel-versions/releases/download/v0.6.5/Ratel-0.6.5.dmg" type="application/octet-stream" sparkle:edSignature="BkxQ3ArlvJHpS0YCEz0dn16I+pWoL8D13cWFYlQ/AO1gdGWo+F6+Uhlv2KslRIewbvr5OwwVvRYK0tzjAhKaDg==" length="11866288" />
+      <enclosure url="https://github.com/benjaminb10/ratel-versions/releases/download/v0.6.6/Ratel-0.6.6.dmg" type="application/octet-stream" sparkle:edSignature="6QzQ+xPn850BbgsYYZbFYeDprOIhq8QApny4sQAxhkAn6AiqjrHblysxoT4kFOFAe2TiMwaXz9tC69OrTDdNDQ==" length="11861596" />
     </item>
   </channel>
 </rss>
